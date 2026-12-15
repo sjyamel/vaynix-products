@@ -4,8 +4,9 @@ Release builds of Vaynix apps, served to https://thevaynix.com.
 
 | File | App | Platform |
 |---|---|---|
-| Tillpoint-Till-0.1.0.apk | Tillpoint | Android |
-| Tillpoint-Setup-0.1.0.exe | Tillpoint | Windows |
+| Tillpoint-Till-0.1.0.apk | Till Point till (withdrawn, not linked from the site) | Android |
+| Tillpoint-Setup-0.2.0.exe | Till Point till (current) | Windows |
+| Tillpoint-Setup-0.1.0.exe | Till Point till (old build) | Windows |
 | Fieldbook-0.1.0.apk | Fieldbook | Android |
 | VaynixKeyboard-2.1.0.apk | Vaynix Keyboard (English, Arabic, swipe typing, clipboard) | Android |
 
