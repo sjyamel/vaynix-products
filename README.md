@@ -9,7 +9,7 @@ Release builds of Vaynix apps, served to https://thevaynix.com.
 | Tillpoint-Setup-0.2.0.exe | Till Point till (old build) | Windows |
 | Tillpoint-Setup-0.1.0.exe | Till Point till (old build) | Windows |
 | Fieldbook-0.1.0.apk | Fieldbook | Android |
-| VaynixKeyboard-2.2.0.apk | Vaynix Keyboard (English, Arabic, swipe typing, clipboard, number pad) | Android |
+| VaynixKeyboard-2.3.0.apk | Vaynix Keyboard (English, Arabic, swipe typing, clipboard, number pad, saved details) | Android |
 
 Web apps: https://tp.thevaynix.com and https://fieldbook.thevaynix.com
 
