@@ -10,12 +10,15 @@ Release builds of Vaynix apps, served to https://thevaynix.com.
 | Tillpoint-Setup-0.1.0.exe | Till Point till (old build) | Windows |
 | Fieldbook-0.1.0.apk | Fieldbook | Android |
 | VaynixKeyboard-2.3.0.apk | Vaynix Keyboard (English, Arabic, swipe typing, clipboard, number pad, saved details) | Android |
-| builds/SciPal-Setup-0.1.0.exe | SciPal for the laptop: host and projector board (installer) | Windows |
-| builds/SciPal-Portable-0.1.0.exe | SciPal for the laptop, no install needed | Windows |
-| builds/SciPal-Pen-0.1.0.apk | SciPal Pen for the tablet | Android |
+| builds/SciPal-Setup-0.2.0.exe | SciPal for the laptop: board, projector, checked maths, PDF slides (installer, current) | Windows |
+| builds/SciPal-Portable-0.2.0.exe | SciPal for the laptop, no install needed (current) | Windows |
+| builds/SciPal-Pen-0.2.0.apk | SciPal Pen for the tablet (current; installs over 0.1.0) | Android |
+| builds/SciPal-Setup-0.1.0.exe | SciPal for the laptop (old build) | Windows |
+| builds/SciPal-Portable-0.1.0.exe | SciPal for the laptop, no install (old build) | Windows |
+| builds/SciPal-Pen-0.1.0.apk | SciPal Pen for the tablet (old build) | Android |
 
 Web apps: https://tp.thevaynix.com and https://fieldbook.thevaynix.com. SciPal's page with setup steps: https://pal.thevaynix.com
 
-SHA-256 checksums for the SciPal files are in builds/SciPal-0.1.0.sha256.
+SHA-256 checksums for the SciPal files are in builds/SciPal-0.2.0.sha256 and builds/SciPal-0.1.0.sha256.
 
 These are early beta builds. The APKs are debug-signed and the Windows installer is unsigned.
